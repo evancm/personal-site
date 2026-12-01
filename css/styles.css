@@ -86,21 +86,15 @@ a:hover {
 
 .portfolio {
   margin-bottom: 3rem;
-}
-
-.portfolio h2 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin: 0 0 1.5rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border);
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
 }
 
 .portfolio-section {
-  margin-bottom: 2rem;
+  margin-bottom: 2.5rem;
 }
 
-.portfolio-section h3 {
+.portfolio-section h2 {
   font-size: 0.875rem;
   font-weight: 600;
   text-transform: uppercase;
@@ -153,10 +147,12 @@ a:hover {
   max-height: 1.125rem;
 }
 
+/* Same size as the description so the pair reads as one block of body text,
+   separated by weight and colour rather than by a third type size. */
 .highlight-name {
-  font-size: 1rem;
+  font-size: 0.925rem;
   font-weight: 600;
-  margin: 0 0 0.2rem;
+  margin: 0 0 0.15rem;
 }
 
 .highlight-name a {
