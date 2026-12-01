@@ -119,7 +119,7 @@ a:hover {
 
 .highlight {
   display: grid;
-  grid-template-columns: 112px 1fr;
+  grid-template-columns: 96px 1fr;
   gap: 1.25rem;
   align-items: start;
 }
@@ -128,17 +128,29 @@ a:hover {
   display: flex;
   align-items: center;
   justify-content: flex-start;
-  min-height: 2.5rem;
+  min-height: 1.75rem;
   overflow: hidden;
 }
 
+/* Logos are normalised to one ink colour; heights are tuned per mark so they
+   match optically rather than by bounding box. */
 .highlight-logo img {
-  max-width: 112px;
-  max-height: 2.5rem;
+  max-width: 96px;
+  max-height: 1.375rem;
   width: auto;
   height: auto;
   object-fit: contain;
+  object-position: left center;
   display: block;
+  opacity: 0.85;
+}
+
+.highlight-logo img.logo--mark {
+  max-height: 1.625rem;
+}
+
+.highlight-logo img.logo--heavy {
+  max-height: 1.125rem;
 }
 
 .highlight-name {
@@ -252,17 +264,25 @@ a:hover {
   }
 
   .highlight {
-    grid-template-columns: 84px 1fr;
+    grid-template-columns: 76px 1fr;
     gap: 1rem;
   }
 
   .highlight-logo {
-    min-height: 2.125rem;
+    min-height: 1.5rem;
   }
 
   .highlight-logo img {
-    max-width: 84px;
-    max-height: 2.125rem;
+    max-width: 76px;
+    max-height: 1.25rem;
+  }
+
+  .highlight-logo img.logo--mark {
+    max-height: 1.5rem;
+  }
+
+  .highlight-logo img.logo--heavy {
+    max-height: 1rem;
   }
 
   .company-list--short {
