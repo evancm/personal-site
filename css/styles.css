@@ -88,25 +88,46 @@ a:hover {
   margin-bottom: 3rem;
 }
 
-.portfolio h2 {
-  font-size: 1.25rem;
-  font-weight: 600;
-  margin: 0 0 1.5rem;
-  padding-bottom: 0.5rem;
-  border-bottom: 1px solid var(--border);
-}
-
+/* Each label binds to the list below it: generous space above, tight below. */
 .portfolio-section {
-  margin-bottom: 2rem;
+  margin-bottom: 2.75rem;
 }
 
-.portfolio-section h3 {
+.portfolio-section h2 {
   font-size: 0.875rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--text-muted);
-  margin: 0 0 0.75rem;
+  margin: 0 0 0.85rem;
+}
+
+.highlights {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.highlight {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  max-width: 33rem;
+}
+
+.highlight-name {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.highlight-name:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.highlight-desc {
+  color: var(--text-muted);
 }
 
 .company-list {
@@ -195,6 +216,10 @@ a:hover {
 
   .company-list {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .highlight {
+    font-size: 0.925rem;
   }
 
   .company-list--short {
